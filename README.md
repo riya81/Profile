@@ -10,7 +10,6 @@
 
 ## 💫 About Me
 
-- 🎓 Currently pursuing **MSc Data Science**
 - 📊 Interested in Data Analytics, Data Visualization, and AI Applications
 - 💡 Enjoy building projects that solve real-world problems using data
 - 🚀 Continuously learning and exploring new technologies
@@ -56,8 +55,6 @@
 
 ![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
 ![Canva](https://img.shields.io/badge/Canva-00C4CC?style=for-the-badge&logo=canva&logoColor=white)
-![GraphQL](https://img.shields.io/badge/GraphQL-E10098?style=for-the-badge&logo=graphql&logoColor=white)
-
 ---
 
 ## 🚀 Featured Projects
